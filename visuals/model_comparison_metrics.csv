@@ -1,0 +1,7 @@
+Model,Approach,Accuracy,Precision,Recall,F1-Score,Confusion_Matrix
+Random Forest,Without PCA,0.8935,0.6458,0.7045,0.6739,"[[2869, 221], [169, 403]]"
+SVM - RBF,Without PCA,0.8596,0.5357,0.7605,0.6286,"[[2713, 377], [137, 435]]"
+SVM - Linear,Without PCA,0.8733,0.5736,0.736,0.6447,"[[2777, 313], [151, 421]]"
+Random Forest,With PCA (90% Var.),0.8684,0.6114,0.4318,0.5061,"[[2933, 157], [325, 247]]"
+SVM - RBF,With PCA (90% Var.),0.8547,0.5254,0.7238,0.6088,"[[2716, 374], [158, 414]]"
+SVM - Linear,With PCA (90% Var.),0.8695,0.5637,0.7273,0.6351,"[[2768, 322], [156, 416]]"
